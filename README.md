@@ -1,0 +1,2 @@
+# carnet-qr
+codigo qr
